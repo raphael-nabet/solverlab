@@ -18,7 +18,7 @@ from PyQt5.QtWidgets import *
 from SOLVERLABDesktop import SOLVERLABDesktop as Desktop
 import SOLVERLAB_utils as MUT # as Module_UTils
 
-from salome.kernel import salome
+import salome
 # Get SALOME PyQt interface
 import SalomePyQt
 import libSALOME_Swig
