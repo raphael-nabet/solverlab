@@ -7,7 +7,7 @@ import sys
 import os
 
 from math import pi, cos, sin, sqrt
-from salome.kernel import SMESH
+import SMESH
 
 geompy = geomBuilder.New()
 smesh = smeshBuilder.New()

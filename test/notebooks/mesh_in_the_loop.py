@@ -19,7 +19,7 @@ except ImportError:
 
 original_stdout = sys.stdout
 
-from salome.kernel import salome
+import salome
 # salome.salome_init()
 # from salome.shaper import model
 # import SHAPERSTUDY
@@ -38,7 +38,7 @@ except:
 
 from salome.shaper import model
 import SHAPERSTUDY
-from salome.kernel import SMESH, SALOMEDS
+import SMESH, SALOMEDS
 from salome.smesh import smeshBuilder
 
 sys.stdout = original_stdout
